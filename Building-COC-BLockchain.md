@@ -1,0 +1,1 @@
+We are currently in a phase of Building COC Blockchain that will have a proof of stack for COD Token in order to avail mining power
