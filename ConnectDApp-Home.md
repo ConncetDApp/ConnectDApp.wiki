@@ -1,0 +1,6 @@
+Welcome to the ConnectDApp wiki!
+Building the future of Decentralised Application, Stand with us, Stay tuned.
+
+"Our initiative are aiming to develop a complete solution for an eco system that host the usage and life cycle of a cryptocurrency from time issuance, hold, Exchange and then spend on real products and services, till we reach the day that Cryptocurrency owners could use it for grocery shopping level, we hope with that solution the inflation rate that could impact Crypto user will be reduced from time to time".
+
+ConnectDApp Portfolio, will be served under one Application Platform Andriod/IOs/ etc...and then user will navigate between products, Was it one of your dream to have one Mobile Platform that facilitate all kind of  daily usage of Mobile Apps including enhanced security and privacy, was it also needed to be part of Cryptocurrency and being able to Mine using your mobile device and also ability to use mined balance for products and service payment, was it part of your dream to send your need suggestion that you wish to find it one day and have a solid team working on it
